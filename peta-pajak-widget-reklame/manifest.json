@@ -1,0 +1,16 @@
+{
+  "name": "peta-pajak-widget-reklame",
+  "label": "Peta Pajak Reklame",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.20.0",
+  "author": "Pusdatin",
+  "description": "Kirim NOP dan koordinat ke API Coretax",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "properties": {},
+  "translatedLocales": [
+    "en"
+  ]
+}

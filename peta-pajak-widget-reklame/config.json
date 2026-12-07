@@ -1,0 +1,5 @@
+{
+  "apiUrl": "http://10.15.90.117/api/v1/reklame/update",
+  "nopField": "nop",
+  "blokField": "id_blok"
+}
